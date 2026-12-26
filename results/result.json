@@ -1,0 +1,17 @@
+{
+ "name": "uda4_daformer",
+ "group": "P4_UDA",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the source-only reference",
+ "metric": "target val mIoU (19 classes, corrupted KITTI-STEP)",
+ "value": 0.16,
+ "chance": 0.1557,
+ "first10_loss": 0.80447,
+ "last10_loss": 0.21195,
+ "gpu_h": 0.669,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-26 08:19",
+ "notes": "DAFormer (Hoyer et al. 2022): MiT-B5 + context-aware fusion decoder, EMA teacher (0.999) with quality-weighted pseudo labels on ClassMix images, rare class sampling, ImageNet feature distance on thing classes, learning-rate warm-up; 6000 steps, batch 4 + 4; peak VRAM 6.8 GiB; seed 777"
+}
