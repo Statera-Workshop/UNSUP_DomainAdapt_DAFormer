@@ -11,6 +11,8 @@
 | Training / inference / checkpoint / functional validation | S check only / not_tested / not published / not_tested |
 <!-- registry:end -->
 
+> **Unstable first-pass result:** the verdict uses seed 777, but only 1 of 5 seeds (777-781) pass. Treat this model as not reproduced yet; help is welcome.
+
 Part of the *Physical AI* model library of **Statera-Workshop** (PAI-SG Phase 4).
 
 | | |
